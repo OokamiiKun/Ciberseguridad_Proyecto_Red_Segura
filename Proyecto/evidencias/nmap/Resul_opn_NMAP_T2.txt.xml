@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.99 scan initiated Sun May 17 03:04:27 2026 as: /usr/lib/nmap/nmap -Pn -A -T3 -p- -&#45;script default,vuln,auth,discovery,safe -oA Resul_opn_NMAP_T2.txt 192.168.20.1 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -Pn -A -T3 -p- -&#45;script default,vuln,auth,discovery,safe -oA Resul_opn_NMAP_T2.txt 192.168.20.1" start="1778979867" startstr="Sun May 17 03:04:27 2026" version="7.99" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="65535" services="1-65535"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<prescript><script id="broadcast-listener" output="&#xa;  ether&#xa;      ARP Request&#xa;        sender ip     sender mac         target ip&#xa;        192.168.10.1  bc:24:11:f6:91:31  192.168.10.141&#xa;  udp&#xa;      DHCP&#xa;        srv ip        cli ip          mask           gw            dns           vendor&#xa;        192.168.10.1  192.168.10.141  255.255.255.0  192.168.10.1  192.168.10.1  -&#xa;"/><script id="broadcast-upnp-info" output=""></script><script id="targets-asn" output="&#xa;  targets-asn.asn is a mandatory parameter&#xa;"/><script id="targets-sniffer" output="Sniffed 12 address(es). &#xa;224.0.0.251&#xa;224.0.0.9&#xa;239.255.255.253&#xa;239.255.255.250&#xa;192.168.10.1&#xa;fe80::be24:11ff:fe94:f224&#xa;0.0.0.0&#xa;216.58.204.170&#xa;224.0.0.1&#xa;224.0.0.13&#xa;8.8.8.8&#xa;224.0.23.12"/><script id="hostmap-robtex" output="*TEMPORARILY DISABLED* due to changes in Robtex&apos;s API. See https://www.robtex.com/api/"/><script id="eap-info" output="&#xa;Available authentication methods with identity=&quot;anonymous&quot; on interface eth0&#xa;  unknown  EAP-TTLS&#xa;  unknown  EAP-TLS&#xa;  unknown  EAP-MSCHAP-V2&#xa;  unknown  PEAP&#xa;"/><script id="broadcast-dhcp-discover" output="&#xa;  Response 1 of 1: &#xa;    Interface: eth0&#xa;    IP Offered: 192.168.10.141&#xa;    Server Identifier: 192.168.10.1&#xa;    Subnet Mask: 255.255.255.0&#xa;    Broadcast Address: 192.168.10.255&#xa;    Router: 192.168.10.1&#xa;    Domain Name: internal&#xa;    Domain Name Server: 192.168.10.1"><table key="Response 1 of 1">
+<elem key="Interface">eth0</elem>
+<elem key="IP Offered">192.168.10.141</elem>
+<elem key="Server Identifier">192.168.10.1</elem>
+<elem key="Subnet Mask">255.255.255.0</elem>
+<elem key="Broadcast Address">192.168.10.255</elem>
+<elem key="Router">192.168.10.1</elem>
+<elem key="Domain Name">internal</elem>
+<elem key="Domain Name Server">192.168.10.1</elem>
+</table>
+</script><script id="http-robtex-shared-ns" output="*TEMPORARILY DISABLED* due to changes in Robtex&apos;s API. See https://www.robtex.com/api/"/></prescript><host starttime="1778979910" endtime="1778980289"><status state="up" reason="user-set" reason_ttl="0"/>
+<address addr="192.168.20.1" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<ports><extraports state="filtered" count="65531">
+<extrareasons reason="no-response" count="65531" proto="tcp" ports="1-52,54-79,81-442,444-53052,53054-65535"/>
+</extraports>
+<port protocol="tcp" portid="53"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="domain" product="Unbound" version="1.24.2" method="probed" conf="10"><cpe>cpe:/a:nlnetlabs:unbound:1.24.2</cpe></service><script id="dns-nsec-enum" output="Can&apos;t determine domain for host 192.168.20.1; use dns-nsec-enum.domains script arg."/><script id="dns-nsec3-enum" output="Can&apos;t determine domain for host 192.168.20.1; use dns-nsec3-enum.domains script arg."/><script id="dns-nsid" output="&#xa;  id.server: OPNsense.internal&#xa;  bind.version: unbound 1.24.2"><elem key="id.server">OPNsense.internal</elem>
+<elem key="bind.version">unbound 1.24.2</elem>
+</script></port>
+<port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http" product="OPNsense" servicefp="SF-Port80-TCP:V=7.99%I=7%D=5/17%Time=6A0914B5%P=x86_64-pc-linux-gnu%r(GetRequest,94,&quot;HTTP/1\.0\x20301\x20Moved\x20Permanently\r\nLocation:\x20https:///\r\nContent-Length:\x200\r\nConnection:\x20close\r\nDate:\x20Sun,\x2017\x20May\x202026\x2001:07:01\x20GMT\r\nServer:\x20OPNsense\r\n\r\n&quot;)%r(HTTPOptions,94,&quot;HTTP/1\.0\x20301\x20Moved\x20Permanently\r\nLocation:\x20https:///\r\nContent-Length:\x200\r\nConnection:\x20close\r\nDate:\x20Sun,\x2017\x20May\x202026\x2001:07:01\x20GMT\r\nServer:\x20OPNsense\r\n\r\n&quot;)%r(RTSPRequest,136,&quot;HTTP/1\.0\x20400\x20Bad\x20Request\r\nContent-Type:\x20text/html\r\nContent-Length:\x20162\r\nConnection:\x20close\r\nDate:\x20Sun,\x2017\x20May\x202026\x2001:07:01\x20GMT\r\nServer:\x20OPNsense\r\n\r\n&lt;!DOCTYPE\x20html&gt;\n&lt;html\x20lang=\&quot;en\&quot;&gt;\n\x20&lt;head&gt;\n\x20\x20&lt;meta\x20charset=\&quot;UTF-8\&quot;\x20/&gt;\n\x20\x20&lt;title&gt;400\x20Bad\x20Request&lt;/title&gt;\n\x20&lt;/head&gt;\n\x20&lt;body&gt;\n\x20\x20&lt;h1&gt;400\x20Bad\x20Request&lt;/h1&gt;\n\x20&lt;/body&gt;\n&lt;/html&gt;\n&quot;)%r(FourOhFourRequest,B3,&quot;HTTP/1\.0\x20301\x20Moved\x20Permanently\r\nLocation:\x20https:///nice%20ports%2C/Trinity\.txt\.bak\r\nContent-Length:\x200\r\nConnection:\x20close\r\nDate:\x20Sun,\x2017\x20May\x202026\x2001:07:05\x20GMT\r\nServer:\x20OPNsense\r\n\r\n&quot;)%r(GenericLines,136,&quot;HTTP/1\.0\x20400\x20Bad\x20Request\r\nContent-Type:\x20text/html\r\nContent-Length:\x20162\r\nConnection:\x20close\r\nDate:\x20Sun,\x2017\x20May\x202026\x2001:07:05\x20GMT\r\nServer:\x20OPNsense\r\n\r\n&lt;!DOCTYPE\x20html&gt;\n&lt;html\x20lang=\&quot;en\&quot;&gt;\n\x20&lt;head&gt;\n\x20\x20&lt;meta\x20charset=\&quot;UTF-8\&quot;\x20/&gt;\n\x20\x20&lt;title&gt;400\x20Bad\x20Request&lt;/title&gt;\n\x20&lt;/head&gt;\n\x20&lt;body&gt;\n\x20\x20&lt;h1&gt;400\x20Bad\x20Request&lt;/h1&gt;\n\x20&lt;/body&gt;\n&lt;/html&gt;\n&quot;)%r(DNSVersionBindReqTCP,136,&quot;HTTP/1\.0\x20400\x20Bad\x20Request\r\nContent-Type:\x20text/html\r\nContent-Length:\x20162\r\nConnection:\x20close\r\nDate:\x20Sun,\x2017\x20May\x202026\x2001:07:10\x20GMT\r\nServer:\x20OPNsense\r\n\r\n&lt;!DOCTYPE\x20html&gt;\n&lt;html\x20lang=\&quot;en\&quot;&gt;\n\x20&lt;head&gt;\n\x20\x20&lt;meta\x20charset=\&quot;UTF-8\&quot;\x20/&gt;\n\x20\x20&lt;title&gt;400\x20Bad\x20Request&lt;/title&gt;\n\x20&lt;/head&gt;\n\x20&lt;body&gt;\n\x20\x20&lt;h1&gt;400\x20Bad\x20Request&lt;/h1&gt;\n\x20&lt;/body&gt;\n&lt;/html&gt;\n&quot;);" method="probed" conf="10"/><script id="http-server-header" output="OPNsense"><elem>OPNsense</elem>
+</script><script id="http-date" output="Sun, 17 May 2026 01:09:06 GMT; -2s from local time."><elem key="date">2026-05-17T01:09:06+00:00</elem>
+<elem key="delta">-2.0</elem>
+</script><script id="http-vhosts" output="&#xa;128 names had status 301"/><script id="http-stored-xss" output="Couldn&apos;t find any stored XSS vulnerabilities."/><script id="http-errors" output="Couldn&apos;t find any error pages."/><script id="http-useragent-tester" output="&#xa;  Status for browser useragent: 200&#xa;  Redirected To: https://192.168.20.1/&#xa;  Allowed User Agents: &#xa;    Mozilla/5.0 (compatible; Nmap Scripting Engine; https://nmap.org/book/nse.html)&#xa;    libwww&#xa;    lwp-trivial&#xa;    libcurl-agent/1.0&#xa;    PHP/&#xa;    Python-urllib/2.5&#xa;    GT::WWW&#xa;    Snoopy&#xa;    MFC_Tear_Sample&#xa;    HTTP::Lite&#xa;    PHPCrawl&#xa;    URI::Fetch&#xa;    Zend_Http_Client&#xa;    http client&#xa;    PECL::HTTP&#xa;    Wget/1.13.4 (linux-gnu)&#xa;    WWW-Mechanize/1.34"><elem key="Status for browser useragent">200</elem>
+<elem key="Redirected To">https://192.168.20.1/</elem>
+<table key="Allowed User Agents">
+<elem>Mozilla/5.0 (compatible; Nmap Scripting Engine; https://nmap.org/book/nse.html)</elem>
+<elem>libwww</elem>
+<elem>lwp-trivial</elem>
+<elem>libcurl-agent/1.0</elem>
+<elem>PHP/</elem>
+<elem>Python-urllib/2.5</elem>
+<elem>GT::WWW</elem>
+<elem>Snoopy</elem>
+<elem>MFC_Tear_Sample</elem>
+<elem>HTTP::Lite</elem>
+<elem>PHPCrawl</elem>
+<elem>URI::Fetch</elem>
+<elem>Zend_Http_Client</elem>
+<elem>http client</elem>
+<elem>PECL::HTTP</elem>
+<elem>Wget/1.13.4 (linux-gnu)</elem>
+<elem>WWW-Mechanize/1.34</elem>
+</table>
+</script><script id="http-feed" output="Couldn&apos;t find any feeds."/><script id="http-userdir-enum" output="Potential Users: root, admin, administrator, webadmin, sysadmin, netadmin, guest, user, web, test"/><script id="http-mobileversion-checker" output="No mobile version detected."/><script id="http-comments-displayer" output="Couldn&apos;t find any comments."/><script id="http-default-accounts" output="&#xa;  [Arris 2307] at /logo_t.gif&#xa;    &lt;blank&gt;:&lt;blank&gt;&#xa;"><table key="Arris 2307">
+<elem key="path">/logo_t.gif</elem>
+<table key="credentials">
+<table>
+<elem key="username"></elem>
+<elem key="password"></elem>
+</table>
+</table>
+</table>
+</script><script id="http-referer-checker" output="Couldn&apos;t find any cross-domain scripts."/><script id="fingerprint-strings" output="&#xa;  DNSVersionBindReqTCP: &#xa;    HTTP/1.0 400 Bad Request&#xa;    Content-Type: text/html&#xa;    Content-Length: 162&#xa;    Connection: close&#xa;    Date: Sun, 17 May 2026 01:07:10 GMT&#xa;    Server: OPNsense&#xa;    &lt;!DOCTYPE html&gt;&#xa;    &lt;html lang=&quot;en&quot;&gt;&#xa;    &lt;head&gt;&#xa;    &lt;meta charset=&quot;UTF-8&quot; /&gt;&#xa;    &lt;title&gt;400 Bad Request&lt;/title&gt;&#xa;    &lt;/head&gt;&#xa;    &lt;body&gt;&#xa;    &lt;h1&gt;400 Bad Request&lt;/h1&gt;&#xa;    &lt;/body&gt;&#xa;    &lt;/html&gt;&#xa;  FourOhFourRequest: &#xa;    HTTP/1.0 301 Moved Permanently&#xa;    Location: https:///nice%20ports%2C/Trinity.txt.bak&#xa;    Content-Length: 0&#xa;    Connection: close&#xa;    Date: Sun, 17 May 2026 01:07:05 GMT&#xa;    Server: OPNsense&#xa;  GenericLines: &#xa;    HTTP/1.0 400 Bad Request&#xa;    Content-Type: text/html&#xa;    Content-Length: 162&#xa;    Connection: close&#xa;    Date: Sun, 17 May 2026 01:07:05 GMT&#xa;    Server: OPNsense&#xa;    &lt;!DOCTYPE html&gt;&#xa;    &lt;html lang=&quot;en&quot;&gt;&#xa;    &lt;head&gt;&#xa;    &lt;meta charset=&quot;UTF-8&quot; /&gt;&#xa;    &lt;title&gt;400 Bad Request&lt;/title&gt;&#xa;    &lt;/head&gt;&#xa;    &lt;body&gt;&#xa;    &lt;h1&gt;400 Bad Request&lt;/h1&gt;&#xa;    &lt;/body&gt;&#xa;    &lt;/html&gt;&#xa;  GetRequest, HTTPOptions: &#xa;    HTTP/1.0 301 Moved Permanently&#xa;    Location: https:///&#xa;    Content-Length: 0&#xa;    Connection: close&#xa;    Date: Sun, 17 May 2026 01:07:01 GMT&#xa;    Server: OPNsense&#xa;  RTSPRequest: &#xa;    HTTP/1.0 400 Bad Request&#xa;    Content-Type: text/html&#xa;    Content-Length: 162&#xa;    Connection: close&#xa;    Date: Sun, 17 May 2026 01:07:01 GMT&#xa;    Server: OPNsense&#xa;    &lt;!DOCTYPE html&gt;&#xa;    &lt;html lang=&quot;en&quot;&gt;&#xa;    &lt;head&gt;&#xa;    &lt;meta charset=&quot;UTF-8&quot; /&gt;&#xa;    &lt;title&gt;400 Bad Request&lt;/title&gt;&#xa;    &lt;/head&gt;&#xa;    &lt;body&gt;&#xa;    &lt;h1&gt;400 Bad Request&lt;/h1&gt;&#xa;    &lt;/body&gt;&#xa;    &lt;/html&gt;"><elem key="DNSVersionBindReqTCP">&#xa;    HTTP/1.0 400 Bad Request&#xa;    Content-Type: text/html&#xa;    Content-Length: 162&#xa;    Connection: close&#xa;    Date: Sun, 17 May 2026 01:07:10 GMT&#xa;    Server: OPNsense&#xa;    &lt;!DOCTYPE html&gt;&#xa;    &lt;html lang=&quot;en&quot;&gt;&#xa;    &lt;head&gt;&#xa;    &lt;meta charset=&quot;UTF-8&quot; /&gt;&#xa;    &lt;title&gt;400 Bad Request&lt;/title&gt;&#xa;    &lt;/head&gt;&#xa;    &lt;body&gt;&#xa;    &lt;h1&gt;400 Bad Request&lt;/h1&gt;&#xa;    &lt;/body&gt;&#xa;    &lt;/html&gt;</elem>
+<elem key="FourOhFourRequest">&#xa;    HTTP/1.0 301 Moved Permanently&#xa;    Location: https:///nice%20ports%2C/Trinity.txt.bak&#xa;    Content-Length: 0&#xa;    Connection: close&#xa;    Date: Sun, 17 May 2026 01:07:05 GMT&#xa;    Server: OPNsense</elem>
+<elem key="GenericLines">&#xa;    HTTP/1.0 400 Bad Request&#xa;    Content-Type: text/html&#xa;    Content-Length: 162&#xa;    Connection: close&#xa;    Date: Sun, 17 May 2026 01:07:05 GMT&#xa;    Server: OPNsense&#xa;    &lt;!DOCTYPE html&gt;&#xa;    &lt;html lang=&quot;en&quot;&gt;&#xa;    &lt;head&gt;&#xa;    &lt;meta charset=&quot;UTF-8&quot; /&gt;&#xa;    &lt;title&gt;400 Bad Request&lt;/title&gt;&#xa;    &lt;/head&gt;&#xa;    &lt;body&gt;&#xa;    &lt;h1&gt;400 Bad Request&lt;/h1&gt;&#xa;    &lt;/body&gt;&#xa;    &lt;/html&gt;</elem>
+<elem key="GetRequest, HTTPOptions">&#xa;    HTTP/1.0 301 Moved Permanently&#xa;    Location: https:///&#xa;    Content-Length: 0&#xa;    Connection: close&#xa;    Date: Sun, 17 May 2026 01:07:01 GMT&#xa;    Server: OPNsense</elem>
+<elem key="RTSPRequest">&#xa;    HTTP/1.0 400 Bad Request&#xa;    Content-Type: text/html&#xa;    Content-Length: 162&#xa;    Connection: close&#xa;    Date: Sun, 17 May 2026 01:07:01 GMT&#xa;    Server: OPNsense&#xa;    &lt;!DOCTYPE html&gt;&#xa;    &lt;html lang=&quot;en&quot;&gt;&#xa;    &lt;head&gt;&#xa;    &lt;meta charset=&quot;UTF-8&quot; /&gt;&#xa;    &lt;title&gt;400 Bad Request&lt;/title&gt;&#xa;    &lt;/head&gt;&#xa;    &lt;body&gt;&#xa;    &lt;h1&gt;400 Bad Request&lt;/h1&gt;&#xa;    &lt;/body&gt;&#xa;    &lt;/html&gt;</elem>
+</script><script id="http-headers" output="&#xa;  Location: https://192.168.20.1/&#xa;  Content-Length: 0&#xa;  Connection: close&#xa;  Date: Sun, 17 May 2026 01:09:09 GMT&#xa;  Server: OPNsense&#xa;  &#xa;  (Request type: GET)&#xa;"/><script id="http-dombased-xss" output="Couldn&apos;t find any DOM based XSS."/><script id="http-security-headers" output="&#xa;  Cache_Control: &#xa;    Header: Cache-Control: no-store, no-cache, must-revalidate&#xa;  Pragma: &#xa;    Header: Pragma: no-cache&#xa;  Expires: &#xa;    Header: Expires: Thu, 19 Nov 1981 08:52:00 GMT"><table key="Cache_Control">
+<elem>Header: Cache-Control: no-store, no-cache, must-revalidate</elem>
+</table>
+<table key="Pragma">
+<elem>Header: Pragma: no-cache</elem>
+</table>
+<table key="Expires">
+<elem>Header: Expires: Thu, 19 Nov 1981 08:52:00 GMT</elem>
+</table>
+</script><script id="http-sitemap-generator" output="&#xa;  Directory structure:&#xa;  Longest directory structure:&#xa;    Depth: 0&#xa;    Dir: /&#xa;  Total files found (by extension):&#xa;    &#xa;"/><script id="http-title" output="Did not follow redirect to https://192.168.20.1/"><elem key="redirect_url">https://192.168.20.1/</elem>
+</script><script id="http-fetch" output="Please enter the complete path of the directory to save data in."><elem key="ERROR">Please enter the complete path of the directory to save data in.</elem>
+</script><script id="http-csrf" output="Couldn&apos;t find any CSRF vulnerabilities."/><script id="http-devframework" output="Couldn&apos;t determine the underlying framework or CMS. Try increasing &apos;httpspider.maxpagecount&apos; value to spider more pages."/><script id="http-chrono" output="Request times for /; avg: 193.16ms; min: 181.77ms; max: 207.61ms"/><script id="http-xssed" output="No previously reported XSS vuln."/></port>
+<port protocol="tcp" portid="443"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="https" product="OPNsense" servicefp="SF-Port443-TCP:V=7.99%T=SSL%I=7%D=5/17%Time=6A0914BB%P=x86_64-pc-linux-gnu%r(GetRequest,90A,&quot;HTTP/1\.0\x20200\x20OK\r\nSet-Cookie:\x20PHPSESSID=d952fa1c19afbea9dcbd691e950cb97c;\x20path=/;\x20secure;\x20HttpOnly;\x20SameSite=Lax\r\nSet-Cookie:\x20PHPSESSID=d952fa1c19afbea9dcbd691e950cb97c;\x20path=/;\x20secure;\x20HttpOnly\r\nExpires:\x20Thu,\x2019\x20Nov\x201981\x2008:52:00\x20GMT\r\nCache-Control:\x20no-store,\x20no-cache,\x20must-revalidate\r\nPragma:\x20no-cache\r\nContent-Security-Policy:\x20default-src\x20&apos;self&apos;;\x20script-src\x20&apos;self&apos;\x20&apos;unsafe-inline&apos;\x20&apos;unsafe-eval&apos;;\x20style-src\x20&apos;self&apos;\x20&apos;unsafe-inline&apos;\x20&apos;unsafe-eval&apos;;\r\nX-Frame-Options:\x20SAMEORIGIN\r\nX-Content-Type-Options:\x20nosniff\r\nX-XSS-Protection:\x201;\x20mode=block\r\nReferrer-Policy:\x20same-origin\r\nContent-type:\x20text/html;\x20charset=UTF-8\r\nContent-Length:\x201603\r\nConnection:\x20close\r\nDate:\x20Sun,\x2017\x20May\x202026\x2001:07:07\x20GMT\r\nServer:\x20OPNsense\r\n\r\n&lt;!doctype\x20html&gt;\n&lt;html\x20lang=\&quot;en-US\&quot;\x20class=\&quot;no-js\&quot;&gt;\n\x20\x20&lt;head&gt;\n\n\x20\x20\x20\x20&lt;meta\x20charset=\&quot;UTF-8\&quot;\x20/&gt;\n\x20\x20\x20\x20&lt;meta\x20http-equiv=\&quot;X-UA-Compatible\&quot;\x20content=\&quot;IE=edge\&quot;&gt;\n\n\x20\x20\x20\x20&lt;meta\x20name=\&quot;robots\&quot;\x20content=\&quot;noindex,&quot;)%r(HTTPOptions,398,&quot;HTTP/1\.0\x20403\x20Forbidden\r\nSet-Cookie:\x20PHPSESSID=f638c0220cd6de7767c14bc940d9ef3e;\x20path=/;\x20secure;\x20HttpOnly;\x20SameSite=Lax\r\nExpires:\x20Thu,\x2019\x20Nov\x201981\x2008:52:00\x20GMT\r\nCache-Control:\x20no-store,\x20no-cache,\x20must-revalidate\r\nPragma:\x20no-cache\r\nContent-type:\x20text/html;\x20charset=UTF-8\r\nContent-Length:\x20553\r\nConnection:\x20close\r\nDate:\x20Sun,\x2017\x20May\x202026\x2001:07:07\x20GMT\r\nServer:\x20OPNsense\r\n\r\n&lt;html&gt;&lt;head&gt;&lt;title&gt;CSRF\x20check\x20failed&lt;/title&gt;\n\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20&lt;script&gt;\n\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\$\(\x20document\x20\)\.ready\(function\(\)\x20{\n\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\$\.ajaxSetup\({\n\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20&apos;beforeSend&apos;:\x20function\(xhr\)\x20{\n\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20xhr\.setRequestHeader\(\&quot;X-CSRFToken\&quot;,\x20\&quot;9EbXqJoLrKGqiACoDpD4tw\&quot;\x20\);\n\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20}\n\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20}\);\n\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20}\);\n\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20&lt;/script&gt;\n\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20&lt;/head&gt;\n\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20&lt;body&gt;\n\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20&lt;p&gt;CSRF\x20check\x20failed\.\x20Your\x20form\x20session\x20may\x20have\x20expired,\x20or\x20you\x20may\x20not\x20have\x20cookies\x20enabled\.&lt;/p&gt;\n\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20&quot;);" tunnel="ssl" method="probed" conf="10"/><script id="http-server-header" output="OPNsense"><elem>OPNsense</elem>
+</script><script id="http-date" output="Sun, 17 May 2026 01:08:43 GMT; -6s from local time."><elem key="date">2026-05-17T01:08:43+00:00</elem>
+<elem key="delta">-6.0</elem>
+</script><script id="http-trane-info" output="Problem with XML parsing of /evox/about"/><script id="http-devframework" output="Couldn&apos;t determine the underlying framework or CMS. Try increasing &apos;httpspider.maxpagecount&apos; value to spider more pages."/><script id="http-vhosts" output="&#xa;128 names had status 403"/><script id="http-vuln-cve2017-1001000" output="ERROR: Script execution failed (use -d to debug)"/><script id="http-feed" output="Couldn&apos;t find any feeds."/><script id="http-csrf" output="Couldn&apos;t find any CSRF vulnerabilities."/><script id="http-dombased-xss" output="Couldn&apos;t find any DOM based XSS."/><script id="ssl-enum-ciphers" output="&#xa;  TLSv1.2: &#xa;    ciphers: &#xa;      TLS_DHE_RSA_WITH_CHACHA20_POLY1305_SHA256 (dh 4096) - A&#xa;      TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256 (secp256r1) - A&#xa;      TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384 (secp256r1) - A&#xa;      TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256 (secp256r1) - A&#xa;    compressors: &#xa;      NULL&#xa;    cipher preference: client&#xa;    warnings: &#xa;      Key exchange (secp256r1) of lower strength than certificate key&#xa;  TLSv1.3: &#xa;    ciphers: &#xa;      TLS_AKE_WITH_AES_128_GCM_SHA256 (ecdh_x25519) - A&#xa;      TLS_AKE_WITH_AES_256_GCM_SHA384 (ecdh_x25519) - A&#xa;      TLS_AKE_WITH_CHACHA20_POLY1305_SHA256 (ecdh_x25519) - A&#xa;    cipher preference: client&#xa;  least strength: A"><table key="TLSv1.2">
+<table key="ciphers">
+<table>
+<elem key="strength">A</elem>
+<elem key="name">TLS_DHE_RSA_WITH_CHACHA20_POLY1305_SHA256</elem>
+<elem key="kex_info">dh 4096</elem>
+</table>
+<table>
+<elem key="strength">A</elem>
+<elem key="name">TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256</elem>
+<elem key="kex_info">secp256r1</elem>
+</table>
+<table>
+<elem key="strength">A</elem>
+<elem key="name">TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384</elem>
+<elem key="kex_info">secp256r1</elem>
+</table>
+<table>
+<elem key="strength">A</elem>
+<elem key="name">TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256</elem>
+<elem key="kex_info">secp256r1</elem>
+</table>
+</table>
+<table key="compressors">
+<elem>NULL</elem>
+</table>
+<elem key="cipher preference">client</elem>
+<table key="warnings">
+<elem>Key exchange (secp256r1) of lower strength than certificate key</elem>
+</table>
+</table>
+<table key="TLSv1.3">
+<table key="ciphers">
+<table>
+<elem key="strength">A</elem>
+<elem key="name">TLS_AKE_WITH_AES_128_GCM_SHA256</elem>
+<elem key="kex_info">ecdh_x25519</elem>
+</table>
+<table>
+<elem key="strength">A</elem>
+<elem key="name">TLS_AKE_WITH_AES_256_GCM_SHA384</elem>
+<elem key="kex_info">ecdh_x25519</elem>
+</table>
+<table>
+<elem key="strength">A</elem>
+<elem key="name">TLS_AKE_WITH_CHACHA20_POLY1305_SHA256</elem>
+<elem key="kex_info">ecdh_x25519</elem>
+</table>
+</table>
+<elem key="cipher preference">client</elem>
+</table>
+<elem key="least strength">A</elem>
+</script><script id="http-vuln-cve2010-0738" output="&#xa;  /jmx-console/: Authentication was not required&#xa;"/><script id="http-fileupload-exploiter" output="&#xa;  &#xa;    Couldn&apos;t find a file-type field.&#xa;  &#xa;    Couldn&apos;t find a file-type field.&#xa;  &#xa;    Couldn&apos;t find a file-type field.&#xa;  &#xa;    Couldn&apos;t find a file-type field."><table>
+<elem>Couldn&apos;t find a file-type field.</elem>
+</table>
+<table>
+<elem>Couldn&apos;t find a file-type field.</elem>
+</table>
+<table>
+<elem>Couldn&apos;t find a file-type field.</elem>
+</table>
+<table>
+<elem>Couldn&apos;t find a file-type field.</elem>
+</table>
+</script><script id="http-majordomo2-dir-traversal" output="ERROR: Script execution failed (use -d to debug)"/><script id="http-security-headers" output="&#xa;  Strict_Transport_Security: &#xa;    HSTS not configured in HTTPS Server&#xa;  Cookie: &#xa;    Cookies are secured with Secure Flag in HTTPS Connection&#xa;  Cache_Control: &#xa;    Header: Cache-Control: no-store, no-cache, must-revalidate&#xa;  Pragma: &#xa;    Header: Pragma: no-cache&#xa;  Expires: &#xa;    Header: Expires: Thu, 19 Nov 1981 08:52:00 GMT"><table key="Strict_Transport_Security">
+<elem>HSTS not configured in HTTPS Server</elem>
+</table>
+<table key="Cookie">
+<elem>Cookies are secured with Secure Flag in HTTPS Connection</elem>
+</table>
+<table key="Cache_Control">
+<elem>Header: Cache-Control: no-store, no-cache, must-revalidate</elem>
+</table>
+<table key="Pragma">
+<elem>Header: Pragma: no-cache</elem>
+</table>
+<table key="Expires">
+<elem>Header: Expires: Thu, 19 Nov 1981 08:52:00 GMT</elem>
+</table>
+</script><script id="http-title" output="Login | OPNsense"><elem key="title">Login | OPNsense</elem>
+</script><script id="http-chrono" output="Request times for /; avg: 596.97ms; min: 185.07ms; max: 1336.02ms"/><script id="http-useragent-tester" output="&#xa;  Status for browser useragent: 200&#xa;  Allowed User Agents: &#xa;    Mozilla/5.0 (compatible; Nmap Scripting Engine; https://nmap.org/book/nse.html)&#xa;    libwww&#xa;    lwp-trivial&#xa;    libcurl-agent/1.0&#xa;    PHP/&#xa;    Python-urllib/2.5&#xa;    GT::WWW&#xa;    Snoopy&#xa;    MFC_Tear_Sample&#xa;    HTTP::Lite&#xa;    PHPCrawl&#xa;    URI::Fetch&#xa;    Zend_Http_Client&#xa;    http client&#xa;    PECL::HTTP&#xa;    Wget/1.13.4 (linux-gnu)&#xa;    WWW-Mechanize/1.34"><elem key="Status for browser useragent">200</elem>
+<table key="Allowed User Agents">
+<elem>Mozilla/5.0 (compatible; Nmap Scripting Engine; https://nmap.org/book/nse.html)</elem>
+<elem>libwww</elem>
+<elem>lwp-trivial</elem>
+<elem>libcurl-agent/1.0</elem>
+<elem>PHP/</elem>
+<elem>Python-urllib/2.5</elem>
+<elem>GT::WWW</elem>
+<elem>Snoopy</elem>
+<elem>MFC_Tear_Sample</elem>
+<elem>HTTP::Lite</elem>
+<elem>PHPCrawl</elem>
+<elem>URI::Fetch</elem>
+<elem>Zend_Http_Client</elem>
+<elem>http client</elem>
+<elem>PECL::HTTP</elem>
+<elem>Wget/1.13.4 (linux-gnu)</elem>
+<elem>WWW-Mechanize/1.34</elem>
+</table>
+</script><script id="http-sitemap-generator" output="&#xa;  Directory structure:&#xa;    /&#xa;      Other: 1&#xa;    /ui/js/&#xa;      Other: 1; js: 2&#xa;  Longest directory structure:&#xa;    Depth: 2&#xa;    Dir: /ui/js/&#xa;  Total files found (by extension):&#xa;    Other: 2; js: 2&#xa;"/><script id="http-fetch" output="Please enter the complete path of the directory to save data in."><elem key="ERROR">Please enter the complete path of the directory to save data in.</elem>
+</script><script id="http-comments-displayer" output="&#xa;Spidering limited to: maxdepth=3; maxpagecount=20; withinhost=192.168.20.1&#xa;    &#xa;    Path: https://192.168.20.1:443/ui/js/jquery-3.5.1.min.js&#xa;    Line number: 1&#xa;    Comment: &#xa;        /*! jQuery v3.5.1 | (c) JS Foundation and other contributors | jquery.org/license */&#xa;    &#xa;    Path: https://192.168.20.1:443/ui/js/theme.js?v=da642afcb1cc0ec9&#xa;    Line number: 1&#xa;    Comment: &#xa;        /* Empty placeholder for theme javascript override */&#xa;"/><script id="ssl-date" output="TLS randomness does not represent time"></script><script id="http-errors" output="Couldn&apos;t find any error pages."/><script id="http-auth-finder" output="&#xa;Spidering limited to: maxdepth=3; maxpagecount=20; withinhost=192.168.20.1&#xa;  url                              method&#xa;  https://192.168.20.1:443/        FORM&#xa;  https://192.168.20.1:443/ui/js/  FORM&#xa;"/><script id="http-headers" output="&#xa;  Set-Cookie: PHPSESSID=eecefdb6797cec2633482b27f3dba293; path=/; secure; HttpOnly; SameSite=Lax&#xa;  Set-Cookie: PHPSESSID=eecefdb6797cec2633482b27f3dba293; path=/; secure; HttpOnly&#xa;  Set-Cookie: cookie_test=fa19ca44691fc2199860964ff0c41a30; expires=Sun, 17 May 2026 02:09:01 GMT; Max-Age=3600; path=/; secure; HttpOnly&#xa;  Expires: Thu, 19 Nov 1981 08:52:00 GMT&#xa;  Cache-Control: no-store, no-cache, must-revalidate&#xa;  Pragma: no-cache&#xa;  Content-Security-Policy: default-src &apos;self&apos;; script-src &apos;self&apos; &apos;unsafe-inline&apos; &apos;unsafe-eval&apos;; style-src &apos;self&apos; &apos;unsafe-inline&apos; &apos;unsafe-eval&apos;;&#xa;  X-Frame-Options: SAMEORIGIN&#xa;  X-Content-Type-Options: nosniff&#xa;  X-XSS-Protection: 1; mode=block&#xa;  Referrer-Policy: same-origin&#xa;  Content-type: text/html; charset=UTF-8&#xa;  Accept-Ranges: bytes&#xa;  Content-Length: 2786&#xa;  Connection: close&#xa;  Date: Sun, 17 May 2026 01:09:00 GMT&#xa;  Server: OPNsense&#xa;  &#xa;  (Request type: GET)&#xa;"/><script id="ssl-cert" output="Subject: commonName=OPNsense.internal/organizationName=OPNsense self-signed web certificate/stateOrProvinceName=Zuid-Holland/countryName=NL&#xa;Subject Alternative Name: DNS:OPNsense.internal&#xa;Not valid before: 2026-05-13T10:19:27&#xa;Not valid after:  2027-06-14T10:19:27"><table key="subject">
+<elem key="commonName">OPNsense.internal</elem>
+<elem key="countryName">NL</elem>
+<elem key="localityName">Middelharnis</elem>
+<elem key="organizationName">OPNsense self-signed web certificate</elem>
+<elem key="stateOrProvinceName">Zuid-Holland</elem>
+</table>
+<table key="issuer">
+<elem key="commonName">OPNsense.internal</elem>
+<elem key="countryName">NL</elem>
+<elem key="localityName">Middelharnis</elem>
+<elem key="organizationName">OPNsense self-signed web certificate</elem>
+<elem key="stateOrProvinceName">Zuid-Holland</elem>
+</table>
+<table key="pubkey">
+<elem key="type">rsa</elem>
+<elem key="bits">4096</elem>
+<elem key="modulus">9DA37FACFB1684EB4CF2445E54CC0A489A244D2DD85641EA94B4CC18214A73D2B38DF4E8C58718434C89E4AC0F7BDE5636D56C8E29C12995D512F3583CD3296325FA7BF1C76AAFF79AADADED816ABB7BA259E6AF56CEDF29A6628F4BD1E4742FEAE67B69DCF7E3C0F0DAA37550059D4C9AA9331569759B02D99F87F1EC6CEA2BBDA62447E6778AF10319471C538C5A730E0F98F7B3067769BC6D390030FA1D4746909B7C73E32B646BAB2DA1977B651ECB050C48F4A632B98C7454EE78D95F6E5C4F85B1FA7EC56881E8451546F3BCECD1DEF3E281E1943002ED6B08A4C89E3A54716DF5B9B7F7063A01EB65E42C97D5D9D3EF21078CEC81B2A2360A240D58D7B19F35DC394AD2AD0DA21EE700883A46E1590525D6E60FB5ABAC0C4FFD4773456AB5E8A72D47CB29435C709FDB0785ECE66283F60156AEF8595DB18A4FE2AE995DB4DE0510FB3579A3FCB86A44CBABE1BBA0FC7D83EBF4AF54886D2BE938DCEF22A0EB6E40394F198A18789B0CE02B092E403A519EFB4A6614E6715F8D7B2CF885DE89C785A6E748621BE699227CD32D7A2A3846A447003969EB2F9EA4B9ACDDB5CCB5A484E566B1417726FA8F3F8E55385C87D9433C47B7DE3D0B0C6E1FF3FCC5904C2AA494DE0A2CD56AF3B2FB189DECE4C775D6343C13E6553485B0954AF1434B4312CE153BAFAFA94BA34BF27E7AB16DF19ACB47B0EB85A4E533A309A2CB</elem>
+<elem key="exponent">65537</elem>
+</table>
+<table key="extensions">
+<table>
+<elem key="name">X509v3 Basic Constraints</elem>
+<elem key="value">CA:FALSE</elem>
+</table>
+<table>
+<elem key="name">Netscape Cert Type</elem>
+<elem key="value">SSL Server</elem>
+</table>
+<table>
+<elem key="name">Netscape Comment</elem>
+<elem key="value">OPNsense Generated Server Certificate</elem>
+</table>
+<table>
+<elem key="name">X509v3 Subject Key Identifier</elem>
+<elem key="value">81:F6:4A:3E:78:57:49:B3:55:AF:98:B3:B6:5F:E3:EA:5F:A5:84:0B</elem>
+</table>
+<table>
+<elem key="name">X509v3 Authority Key Identifier</elem>
+<elem key="value">DirName:/CN=OPNsense.internal/C=NL/ST=Zuid-Holland/L=Middelharnis/O=OPNsense self-signed web certificate&#xa;serial:1A:B2:40:DC:DC:4E:15:90:41:6F:BE:DA:37:FC:40:25:3A:AB:E0:8E</elem>
+</table>
+<table>
+<elem key="name">X509v3 Extended Key Usage</elem>
+<elem key="value">TLS Web Server Authentication, 1.3.6.1.5.5.8.2.2</elem>
+</table>
+<table>
+<elem key="name">X509v3 Key Usage</elem>
+<elem key="value">Digital Signature, Key Encipherment</elem>
+</table>
+<table>
+<elem key="name">X509v3 Subject Alternative Name</elem>
+<elem key="value">DNS:OPNsense.internal</elem>
+</table>
+</table>
+<elem key="sig_algo">sha256WithRSAEncryption</elem>
+<table key="validity">
+<elem key="notBefore">2026-05-13T10:19:27</elem>
+<elem key="notAfter">2027-06-14T10:19:27</elem>
+</table>
+<elem key="md5">64e4b611f7ebef75757fa8f79b131dbf</elem>
+<elem key="sha1">8ea82e46a9637b64632bb43c1b2d8beeca730dbe</elem>
+<elem key="sha256">ac5b4a01c6f619e098d56ff53ccc57c68bf6fd1e24f1cac2e37289f04245d483</elem>
+<elem key="pem">-&#45;&#45;&#45;&#45;BEGIN CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;MIIHEjCCBPqgAwIBAgIUGrJA3NxOFZBBb77aN/xAJTqr4I4wDQYJKoZIhvcNAQEL&#xa;BQAwgYYxGjAYBgNVBAMMEU9QTnNlbnNlLmludGVybmFsMQswCQYDVQQGEwJOTDEV&#xa;MBMGA1UECAwMWnVpZC1Ib2xsYW5kMRUwEwYDVQQHDAxNaWRkZWxoYXJuaXMxLTAr&#xa;BgNVBAoMJE9QTnNlbnNlIHNlbGYtc2lnbmVkIHdlYiBjZXJ0aWZpY2F0ZTAeFw0y&#xa;NjA1MTMxMDE5MjdaFw0yNzA2MTQxMDE5MjdaMIGGMRowGAYDVQQDDBFPUE5zZW5z&#xa;ZS5pbnRlcm5hbDELMAkGA1UEBhMCTkwxFTATBgNVBAgMDFp1aWQtSG9sbGFuZDEV&#xa;MBMGA1UEBwwMTWlkZGVsaGFybmlzMS0wKwYDVQQKDCRPUE5zZW5zZSBzZWxmLXNp&#xa;Z25lZCB3ZWIgY2VydGlmaWNhdGUwggIiMA0GCSqGSIb3DQEBAQUAA4ICDwAwggIK&#xa;AoICAQCdo3+s+xaE60zyRF5UzApImiRNLdhWQeqUtMwYIUpz0rON9OjFhxhDTInk&#xa;rA973lY21WyOKcEpldUS81g80yljJfp78cdqr/eara3tgWq7e6JZ5q9Wzt8ppmKP&#xa;S9HkdC/q5ntp3PfjwPDao3VQBZ1MmqkzFWl1mwLZn4fx7GzqK72mJEfmd4rxAxlH&#xa;HFOMWnMOD5j3swZ3abxtOQAw+h1HRpCbfHPjK2Rrqy2hl3tlHssFDEj0pjK5jHRU&#xa;7njZX25cT4Wx+n7FaIHoRRVG87zs0d7z4oHhlDAC7WsIpMieOlRxbfW5t/cGOgHr&#xa;ZeQsl9XZ0+8hB4zsgbKiNgokDVjXsZ813DlK0q0Noh7nAIg6RuFZBSXW5g+1q6wM&#xa;T/1Hc0VqteinLUfLKUNccJ/bB4Xs5mKD9gFWrvhZXbGKT+KumV203gUQ+zV5o/y4&#xa;akTLq+G7oPx9g+v0r1SIbSvpONzvIqDrbkA5TxmKGHibDOArCS5AOlGe+0pmFOZx&#xa;X417LPiF3onHhabnSGIb5pkifNMteio4RqRHADlp6y+epLms3bXMtaSE5WaxQXcm&#xa;+o8/jlU4XIfZQzxHt949CwxuH/P8xZBMKqSU3gos1WrzsvsYnezkx3XWNDwT5lU0&#xa;hbCVSvFDS0MSzhU7r6+pS6NL8n56sW3xmstHsOuFpOUzowmiywIDAQABo4IBdDCC&#xa;AXAwCQYDVR0TBAIwADARBglghkgBhvhCAQEEBAMCBkAwNAYJYIZIAYb4QgENBCcW&#xa;JU9QTnNlbnNlIEdlbmVyYXRlZCBTZXJ2ZXIgQ2VydGlmaWNhdGUwHQYDVR0OBBYE&#xa;FIH2Sj54V0mzVa+Ys7Zf4+pfpYQLMIGwBgNVHSMEgagwgaWhgYykgYkwgYYxGjAY&#xa;BgNVBAMMEU9QTnNlbnNlLmludGVybmFsMQswCQYDVQQGEwJOTDEVMBMGA1UECAwM&#xa;WnVpZC1Ib2xsYW5kMRUwEwYDVQQHDAxNaWRkZWxoYXJuaXMxLTArBgNVBAoMJE9Q&#xa;TnNlbnNlIHNlbGYtc2lnbmVkIHdlYiBjZXJ0aWZpY2F0ZYIUGrJA3NxOFZBBb77a&#xa;N/xAJTqr4I4wHQYDVR0lBBYwFAYIKwYBBQUHAwEGCCsGAQUFCAICMAsGA1UdDwQE&#xa;AwIFoDAcBgNVHREEFTATghFPUE5zZW5zZS5pbnRlcm5hbDANBgkqhkiG9w0BAQsF&#xa;AAOCAgEAKlL62gS9VurNTyA4bV27im9+OhQfm3ZYcwRE8qe+KtE8rSx8C0eCuiIS&#xa;PnZct7LXxgsvblD1Uu147mGr3e/2ApWyKxaH9GRQp1EZVFPSVCiu8DQAc5m791CI&#xa;nEIFe7sm+dT/XGIF5AGsFA4a1Tj5vINvH0zRq9Oar46MwcCXLepBHNpm+SsH3/aC&#xa;w6Cadcp1dFtmuj+ysAUT0RoyD11QaOdUNokheo4vpZO17jnj49W5d5ZbwzgRtCEN&#xa;vz4EwZlfR0ijxQjxHWAXjInrPO1LoaPzqIoV8ZqaHHUfr03GQM0WbUfufEqd+d12&#xa;Vs3H5ms6S7WV1uHjAxcrqrzCxy0C71nyGvxGu+S+wigFdhX5b4f6g3EIOy/1H67q&#xa;4NCTRA+UrtFCgObuGaucUhkIXRPy0j1YjHXk80ziFIlu0LnW1EfWN4ZehUF4yaSI&#xa;/aeihFpHHgrSbZeaeal0kKU2zifT7gKAjvXuFv+/8+TifiRbYOk0fb3jF5Z4Ht44&#xa;2ls9Qh6VATwCGxrI+bW1QnmxyA4dF6ZPoYQZB5jgnC1vFQGRv3QkCUH3lju7qSZn&#xa;Dm6Y7Wm0VYJZIcCeUIXcVqtvnT6g9vmMJQWuR8Bm3A7OZd85rVZbGeYGYRiIGEkb&#xa;NWMZtBiNXXMjwydx35ikAZUy6P7N24mkCIgnkplm2gWvHbKT2b4=&#xa;-&#45;&#45;&#45;&#45;END CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;</elem>
+</script><script id="http-stored-xss" output="Couldn&apos;t find any stored XSS vulnerabilities."/><script id="fingerprint-strings" output="&#xa;  GetRequest: &#xa;    HTTP/1.0 200 OK&#xa;    Set-Cookie: PHPSESSID=d952fa1c19afbea9dcbd691e950cb97c; path=/; secure; HttpOnly; SameSite=Lax&#xa;    Set-Cookie: PHPSESSID=d952fa1c19afbea9dcbd691e950cb97c; path=/; secure; HttpOnly&#xa;    Expires: Thu, 19 Nov 1981 08:52:00 GMT&#xa;    Cache-Control: no-store, no-cache, must-revalidate&#xa;    Pragma: no-cache&#xa;    Content-Security-Policy: default-src &apos;self&apos;; script-src &apos;self&apos; &apos;unsafe-inline&apos; &apos;unsafe-eval&apos;; style-src &apos;self&apos; &apos;unsafe-inline&apos; &apos;unsafe-eval&apos;;&#xa;    X-Frame-Options: SAMEORIGIN&#xa;    X-Content-Type-Options: nosniff&#xa;    X-XSS-Protection: 1; mode=block&#xa;    Referrer-Policy: same-origin&#xa;    Content-type: text/html; charset=UTF-8&#xa;    Content-Length: 1603&#xa;    Connection: close&#xa;    Date: Sun, 17 May 2026 01:07:07 GMT&#xa;    Server: OPNsense&#xa;    &lt;!doctype html&gt;&#xa;    &lt;html lang=&quot;en-US&quot; class=&quot;no-js&quot;&gt;&#xa;    &lt;head&gt;&#xa;    &lt;meta charset=&quot;UTF-8&quot; /&gt;&#xa;    &lt;meta http-equiv=&quot;X-UA-Compatible&quot; content=&quot;IE=edge&quot;&gt;&#xa;    &lt;meta name=&quot;robots&quot; content=&quot;noindex,&#xa;  HTTPOptions: &#xa;    HTTP/1.0 403 Forbidden&#xa;    Set-Cookie: PHPSESSID=f638c0220cd6de7767c14bc940d9ef3e; path=/; secure; HttpOnly; SameSite=Lax&#xa;    Expires: Thu, 19 Nov 1981 08:52:00 GMT&#xa;    Cache-Control: no-store, no-cache, must-revalidate&#xa;    Pragma: no-cache&#xa;    Content-type: text/html; charset=UTF-8&#xa;    Content-Length: 553&#xa;    Connection: close&#xa;    Date: Sun, 17 May 2026 01:07:07 GMT&#xa;    Server: OPNsense&#xa;    &lt;html&gt;&lt;head&gt;&lt;title&gt;CSRF check failed&lt;/title&gt;&#xa;    &lt;script&gt;&#xa;    document ).ready(function() {&#xa;    $.ajaxSetup({&#xa;    &apos;beforeSend&apos;: function(xhr) {&#xa;    xhr.setRequestHeader(&quot;X-CSRFToken&quot;, &quot;9EbXqJoLrKGqiACoDpD4tw&quot; );&#xa;    &lt;/script&gt;&#xa;    &lt;/head&gt;&#xa;    &lt;body&gt;&#xa;    &lt;p&gt;CSRF check failed. Your form session may have expired, or you may not have cookies enabled.&lt;/p&gt;"><elem key="GetRequest">&#xa;    HTTP/1.0 200 OK&#xa;    Set-Cookie: PHPSESSID=d952fa1c19afbea9dcbd691e950cb97c; path=/; secure; HttpOnly; SameSite=Lax&#xa;    Set-Cookie: PHPSESSID=d952fa1c19afbea9dcbd691e950cb97c; path=/; secure; HttpOnly&#xa;    Expires: Thu, 19 Nov 1981 08:52:00 GMT&#xa;    Cache-Control: no-store, no-cache, must-revalidate&#xa;    Pragma: no-cache&#xa;    Content-Security-Policy: default-src &apos;self&apos;; script-src &apos;self&apos; &apos;unsafe-inline&apos; &apos;unsafe-eval&apos;; style-src &apos;self&apos; &apos;unsafe-inline&apos; &apos;unsafe-eval&apos;;&#xa;    X-Frame-Options: SAMEORIGIN&#xa;    X-Content-Type-Options: nosniff&#xa;    X-XSS-Protection: 1; mode=block&#xa;    Referrer-Policy: same-origin&#xa;    Content-type: text/html; charset=UTF-8&#xa;    Content-Length: 1603&#xa;    Connection: close&#xa;    Date: Sun, 17 May 2026 01:07:07 GMT&#xa;    Server: OPNsense&#xa;    &lt;!doctype html&gt;&#xa;    &lt;html lang=&quot;en-US&quot; class=&quot;no-js&quot;&gt;&#xa;    &lt;head&gt;&#xa;    &lt;meta charset=&quot;UTF-8&quot; /&gt;&#xa;    &lt;meta http-equiv=&quot;X-UA-Compatible&quot; content=&quot;IE=edge&quot;&gt;&#xa;    &lt;meta name=&quot;robots&quot; content=&quot;noindex,</elem>
+<elem key="HTTPOptions">&#xa;    HTTP/1.0 403 Forbidden&#xa;    Set-Cookie: PHPSESSID=f638c0220cd6de7767c14bc940d9ef3e; path=/; secure; HttpOnly; SameSite=Lax&#xa;    Expires: Thu, 19 Nov 1981 08:52:00 GMT&#xa;    Cache-Control: no-store, no-cache, must-revalidate&#xa;    Pragma: no-cache&#xa;    Content-type: text/html; charset=UTF-8&#xa;    Content-Length: 553&#xa;    Connection: close&#xa;    Date: Sun, 17 May 2026 01:07:07 GMT&#xa;    Server: OPNsense&#xa;    &lt;html&gt;&lt;head&gt;&lt;title&gt;CSRF check failed&lt;/title&gt;&#xa;    &lt;script&gt;&#xa;    document ).ready(function() {&#xa;    $.ajaxSetup({&#xa;    &apos;beforeSend&apos;: function(xhr) {&#xa;    xhr.setRequestHeader(&quot;X-CSRFToken&quot;, &quot;9EbXqJoLrKGqiACoDpD4tw&quot; );&#xa;    &lt;/script&gt;&#xa;    &lt;/head&gt;&#xa;    &lt;body&gt;&#xa;    &lt;p&gt;CSRF check failed. Your form session may have expired, or you may not have cookies enabled.&lt;/p&gt;</elem>
+</script><script id="http-mobileversion-checker" output="No mobile version detected."/><script id="http-referer-checker" output="Couldn&apos;t find any cross-domain scripts."/><script id="http-unsafe-output-escaping" output="ERROR: Script execution failed (use -d to debug)"/><script id="http-config-backup" output="ERROR: Script execution failed (use -d to debug)"/><script id="http-xssed" output="No previously reported XSS vuln."/><script id="http-sql-injection" output="ERROR: Script execution failed (use -d to debug)"/></port>
+<port protocol="tcp" portid="53053"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="domain" product="Cloudflare public DNS" method="probed" conf="10"/><script id="dns-nsec-enum" output="Can&apos;t determine domain for host 192.168.20.1; use dns-nsec-enum.domains script arg."/><script id="dns-nsec3-enum" output="Can&apos;t determine domain for host 192.168.20.1; use dns-nsec3-enum.domains script arg."/></port>
+</ports>
+<os><portused state="open" proto="tcp" portid="53"/>
+<osmatch name="FreeBSD 11.2-RELEASE" accuracy="93" line="28598">
+<osclass type="general purpose" vendor="FreeBSD" osfamily="FreeBSD" osgen="11.X" accuracy="93"><cpe>cpe:/o:freebsd:freebsd:11.2</cpe></osclass>
+</osmatch>
+</os>
+<uptime seconds="207" lastboot="Sun May 17 03:08:02 2026"/>
+<distance value="1"/>
+<tcpsequence index="263" difficulty="Good luck!" values="6AA65794,FFF8E679,EE5E14DE,7D0E0A63,FCC429C2,C017AFC2"/>
+<ipidsequence class="All zeros" values="0,0,0,0,0,0"/>
+<tcptssequence class="other" values="5F793EF8,5E3C73A1,61AA37E,221EDDB,A184CF6C,D2DDD696"/>
+<hostscript><script id="dns-brute" output="Can&apos;t guess domain of &quot;192.168.20.1&quot;; use dns-brute.domain script argument."/><script id="firewalk" output="&#xa;HOP  HOST            PROTOCOL  BLOCKED PORTS&#xa;0    192.168.10.105  tcp       1-10&#xa;"/><script id="clock-skew" output="mean: -4s, deviation: 2s, median: -6s"><elem key="count">2</elem>
+<elem key="stddev">2</elem>
+<elem key="median">-6</elem>
+<elem key="mean">-4</elem>
+</script><script id="path-mtu" output="PMTU == 1500"/><script id="fcrdns" output="FAIL (No PTR record)"><table key="&lt;none&gt;">
+<elem key="status">fail</elem>
+<elem key="reason">No PTR record</elem>
+</table>
+</script><script id="ipidseq" output="All zeros"/><script id="dns-blacklist" output="&#xa;  SPAM&#xa;    l2.apews.org - FAIL&#xa;    list.quorum.to - SPAM&#xa;"/><script id="port-states" output="&#xa;  tcp: &#xa;    open: 53,80,443,53053&#xa;    filtered: 1-52,54-79,81-442,444-53052,53054-65535"><table key="tcp">
+<elem key="open">53,80,443,53053</elem>
+<elem key="filtered">1-52,54-79,81-442,444-53052,53054-65535</elem>
+</table>
+</script><script id="traceroute-geolocation" output="&#xa;  HOP  RTT   ADDRESS       GEOLOCATION&#xa;  1    1.88  192.168.20.1  - ,- &#xa;"><table>
+<elem key="rtt">1.88</elem>
+<elem key="ip">192.168.20.1</elem>
+<elem key="hop">1</elem>
+</table>
+</script><script id="qscan" output="&#xa;PORT   FAMILY  MEAN (us)  STDDEV  LOSS (%)&#xa;53     0       745.90     71.94   0.0%&#xa;80     0       741.40     178.16  0.0%&#xa;443    0       767.20     119.27  0.0%&#xa;53053  0       737.10     81.50   0.0%&#xa;"/></hostscript><trace port="53" proto="tcp">
+<hop ttl="1" ipaddr="192.168.20.1" rtt="1.88"/>
+</trace>
+<times srtt="1250" rttvar="572" to="100000"/>
+</host>
+<postscript><script id="creds-summary" output="&#xa;  192.168.20.1: &#xa;    80/http: &#xa;      &lt;empty&gt; - Valid credentials"><table key="192.168.20.1">
+<table key="80/http">
+<table>
+<elem key="state">Valid credentials</elem>
+<elem key="password">&lt;empty&gt;</elem>
+</table>
+</table>
+</table>
+</script><script id="reverse-index" output="&#xa;  53/tcp: 192.168.20.1&#xa;  80/tcp: 192.168.20.1&#xa;  443/tcp: 192.168.20.1&#xa;  53053/tcp: 192.168.20.1"><table key="53/tcp">
+<elem>192.168.20.1</elem>
+</table>
+<table key="80/tcp">
+<elem>192.168.20.1</elem>
+</table>
+<table key="443/tcp">
+<elem>192.168.20.1</elem>
+</table>
+<table key="53053/tcp">
+<elem>192.168.20.1</elem>
+</table>
+</script></postscript><runstats><finished time="1778980289" timestr="Sun May 17 03:11:29 2026" summary="Nmap done at Sun May 17 03:11:29 2026; 1 IP address (1 host up) scanned in 422.95 seconds" elapsed="422.95" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

@@ -1,0 +1,186 @@
+http://192.168.30.10 [200 OK] Apache[2.4.58], Country[RESERVED][ZZ], HTTPServer[Ubuntu Linux][Apache/2.4.58 (Ubuntu)], IP[192.168.30.10], Title[Apache2 Ubuntu Default Page: It works]
+- Nikto v2.6.0
+---------------------------------------------------------------------------
++ [FAIL] Unable to connect to 192.168.30.10:443.
+- Nikto v2.6.0
+---------------------------------------------------------------------------
++ [FAIL] Unable to connect to 192.168.30.10:443.
+- Nikto v2.6.0
+---------------------------------------------------------------------------
++ Target IP:          192.168.30.10
++ Target Hostname:    192.168.30.10
++ Target Port:        80
++ Platform:           Linux/Unix
++ Start Time:         2026-05-16 16:45:40 (GMT2)
+---------------------------------------------------------------------------
++ Server: Apache/2.4.58 (Ubuntu)
++ No CGI Directories found (use '-C all' to force check all possible dirs). CGI tests skipped.
++ [600050] Apache/2.4.58 appears to be outdated (current is at least 2.4.66).
++ [999984] /: Server may leak inodes via ETags, header found with file /, inode: 29af, size: 651c8c7653dce, mtime: gzip. See: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2003-1418
++ [013587] /: Suggested security header missing: strict-transport-security. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Strict-Transport-Security
++ [013587] /: Suggested security header missing: referrer-policy. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Referrer-Policy
++ [013587] /: Suggested security header missing: content-security-policy. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP
++ [013587] /: Suggested security header missing: permissions-policy. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Permissions-Policy
++ [013587] /: Suggested security header missing: x-content-type-options. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Content-Type-Options
++ [999990] OPTIONS: Allowed HTTP Methods: POST, OPTIONS, HEAD, GET .
++ [95] /login.php: Cookie PHPSESSID created without the httponly flag. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies
++ [006333] /login.php: Admin login page/section found.
++ [007342] /: X-Frame-Options header is deprecated and was replaced with the Content-Security-Policy HTTP header with the frame-ancestors directive. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/X-Frame-Options
++ [007352] /: The X-Content-Type-Options header is not set. This could allow the user agent to render the content of the site in a different fashion to the MIME type. See: https://www.netsparker.com/web-vulnerability-scanner/vulnerabilities/missing-content-type-header/
++ 8114 requests: 16 errors and 12 items reported on the remote host
++ End Time:           2026-05-16 16:51:18 (GMT2) (338 seconds)
+---------------------------------------------------------------------------
++ 1 host(s) tested
+Incorrect Usage: flag provided but not defined: -W
+
+NAME:
+   gobuster dir - Uses directory/file enumeration mode
+
+USAGE:
+   gobuster dir command [command options] [arguments...]
+
+COMMANDS:
+   help, h  Shows a list of commands or help for one command
+
+OPTIONS:
+   --url value, -u value                                    The target URL
+   --cookies value, -c value                                Cookies to use for the requests
+   --username value, -U value                               Username for Basic Auth
+   --password value, -P value                               Password for Basic Auth
+   --follow-redirect, -r                                    Follow redirects (default: false)
+   --headers value, -H value [ --headers value, -H value ]  Specify HTTP headers, -H 'Header1: val1' -H 'Header2: val2'
+   --no-canonicalize-headers, --nch                         Do not canonicalize HTTP header names. If set header names are sent as is (default: false)
+   --method value, -m value                                 the password to the p12 file (default: "GET")
+   --useragent value, -a value                              Set the User-Agent string (default: "gobuster/3.8.2")
+   --random-agent, --rua                                    Use a random User-Agent string (default: false)
+   --proxy value                                            Proxy to use for requests [http(s)://host:port] or [socks5://host:port]
+   --timeout value, --to value                              HTTP Timeout (default: 10s)
+   --no-tls-validation, -k                                  Skip TLS certificate verification (default: false)
+   --retry                                                  Should retry on request timeout (default: false)
+   --retry-attempts value, --ra value                       Times to retry on request timeout (default: 3)
+   --client-cert-pem value, --ccp value                     public key in PEM format for optional TLS client certificates]
+   --client-cert-pem-key value, --ccpk value                private key in PEM format for optional TLS client certificates (this key needs to have no password)
+   --client-cert-p12 value, --ccp12 value                   a p12 file to use for options TLS client certificates
+   --client-cert-p12-password value, --ccp12p value         the password to the p12 file
+   --tls-renegotiation                                      Enable TLS renegotiation (default: false)
+   --interface value, --iface value                         specify network interface to use. Can't be used with local-ip
+   --local-ip value                                         specify local ip of network interface to use. Can't be used with interface
+   --wordlist value, -w value                               Path to the wordlist. Set to - to use STDIN.
+   --delay value, -d value                                  Time each thread waits between requests (e.g. 1500ms) (default: 0s)
+   --threads value, -t value                                Number of concurrent threads (default: 10)
+   --wordlist-offset value, --wo value                      Resume from a given position in the wordlist (default: 0)
+   --output value, -o value                                 Output file to write results to (defaults to stdout)
+   --quiet, -q                                              Don't print the banner and other noise (default: false)
+   --no-progress, --np                                      Don't display progress (default: false)
+   --no-error, --ne                                         Don't display errors (default: false)
+   --pattern value, -p value                                File containing replacement patterns
+   --discover-pattern value, --pd value                     File containing replacement patterns applied to successful guesses
+   --no-color, --nc                                         Disable color output (default: false)
+   --debug                                                  enable debug output (default: false)
+   --status-codes value, -s value                           Positive status codes (will be overwritten with status-codes-blacklist if set). Can also handle ranges like 200,300-400,404
+   --status-codes-blacklist value, -b value                 Negative status codes (will override status-codes if set). Can also handle ranges like 200,300-400,404. (default: "404")
+   --extensions value, -x value                             File extension(s) to search for
+   --extensions-file value, -X value                        Read file extension(s) to search from the file
+   --expanded, -e                                           Expanded mode, print full URLs (default: false)
+   --no-status, -n                                          Don't print status codes (default: false)
+   --hide-length, --hl                                      Hide the length of the body in the output (default: false)
+   --add-slash, -f                                          Append / to each request (default: false)
+   --discover-backup, --db                                  Upon finding a file search for backup files by appending multiple backup extensions (default: false)
+   --exclude-length value, --xl value                       exclude the following content lengths (completely ignores the status). You can separate multiple lengths by comma and it also supports ranges like 203-206
+   --force                                                  Continue even if the prechecks fail. Please only use this if you know what you are doing, it can lead to unexpected results. (default: false)
+   --help, -h                                               show help
+===============================================================
+Gobuster v3.8.2
+by OJ Reeves (@TheColonial) & Christian Mehlmauer (@firefart)
+===============================================================
+[+] Url:                     http://192.168.30.10
+[+] Method:                  GET
+[+] Threads:                 10
+[+] Wordlist:                /usr/share/wordlists/dirb/common.txt
+[+] Negative Status codes:   404
+[+] User Agent:              gobuster/3.8.2
+[+] Timeout:                 10s
+===============================================================
+Starting gobuster in directory enumeration mode
+===============================================================
+.hta                 (Status: 403) [Size: 278]
+.htaccess            (Status: 403) [Size: 278]
+.htpasswd            (Status: 403) [Size: 278]
+index.html           (Status: 200) [Size: 10671]
+server-status        (Status: 403) [Size: 278]
+===============================================================
+Finished
+===============================================================
+        ___
+       __H__
+ ___ ___[(]_____ ___ ___  {1.10.4#stable}
+|_ -| . [.]     | .'| . |
+|___|_  [)]_|_|_|__,|  _|
+      |_|V...       |_|   https://sqlmap.org
+
+[!] legal disclaimer: Usage of sqlmap for attacking targets without prior mutual consent is illegal. It is the end user's responsibility to obey all applicable local, state and federal laws. Developers assume no liability and are not responsible for any misuse or damage caused by this program
+
+[*] starting @ 22:21:27 /2026-05-16/
+
+[22:21:27] [INFO] parsing HTTP request from 'request.txt'
+[22:21:27] [WARNING] provided value for parameter 'login' is empty. Please, always use only valid parameter values so sqlmap could be able to run properly
+[22:21:27] [INFO] testing connection to the target URL
+[22:21:37] [CRITICAL] previous heuristics detected that the target is protected by some kind of WAF/IPS
+[22:21:37] [INFO] testing if the target URL content is stable
+[22:21:47] [INFO] target URL content is stable
+[22:21:47] [INFO] testing if POST parameter 'usuario' is dynamic
+[22:21:57] [WARNING] POST parameter 'usuario' does not appear to be dynamic
+[22:22:07] [WARNING] heuristic (basic) test shows that POST parameter 'usuario' might not be injectable
+[22:22:17] [INFO] testing for SQL injection on POST parameter 'usuario'
+[22:22:17] [INFO] testing 'AND boolean-based blind - WHERE or HAVING clause'
+[22:23:58] [INFO] testing 'Boolean-based blind - Parameter replace (original value)'
+[22:24:18] [INFO] testing 'MySQL >= 5.1 AND error-based - WHERE, HAVING, ORDER BY or GROUP BY clause (EXTRACTVALUE)'
+[22:25:08] [INFO] testing 'PostgreSQL AND error-based - WHERE or HAVING clause'
+[22:25:58] [INFO] testing 'Microsoft SQL Server/Sybase AND error-based - WHERE or HAVING clause (IN)'
+[22:26:48] [INFO] testing 'Oracle AND error-based - WHERE or HAVING clause (XMLType)'
+[22:27:38] [INFO] testing 'Generic inline queries'
+[22:27:48] [INFO] testing 'PostgreSQL > 8.1 stacked queries (comment)'
+[22:28:28] [INFO] testing 'Microsoft SQL Server/Sybase stacked queries (comment)'
+[22:29:08] [INFO] testing 'Oracle stacked queries (DBMS_PIPE.RECEIVE_MESSAGE - comment)'
+[22:29:49] [INFO] testing 'MySQL >= 5.0.12 AND time-based blind (query SLEEP)'
+[22:30:39] [INFO] POST parameter 'usuario' appears to be 'MySQL >= 5.0.12 AND time-based blind (query SLEEP)' injectable 
+it looks like the back-end DBMS is 'MySQL'. Do you want to skip test payloads specific for other DBMSes? [Y/n] Y
+for the remaining tests, do you want to include all tests for 'MySQL' extending provided level (1) and risk (1) values? [Y/n] Y
+[22:30:39] [INFO] testing 'Generic UNION query (NULL) - 1 to 20 columns'
+[22:30:39] [INFO] automatically extending ranges for UNION query injection technique tests as there is at least one other (potential) technique found
+[22:30:59] [INFO] 'ORDER BY' technique appears to be usable. This should reduce the time needed to find the right number of query columns. Automatically extending the range for current UNION query injection technique test
+[22:31:39] [INFO] target URL appears to have 3 columns in query
+got a 302 redirect to 'http://192.168.30.10/tienda.php'. Do you want to follow? [Y/n] Y
+redirect is a result of a POST request. Do you want to resend original POST data to a new location? [y/N] N
+[22:31:59] [WARNING] reflective value(s) found and filtering out
+do you want to (re)try to find proper UNION column types with fuzzy test? [y/N] N
+injection not exploitable with NULL values. Do you want to try with a random integer value for option '--union-char'? [Y/n] Y
+[22:39:40] [WARNING] if UNION based SQL injection is not detected, please consider forcing the back-end DBMS (e.g. '--dbms=mysql') 
+[22:43:11] [INFO] target URL appears to be UNION injectable with 3 columns
+injection not exploitable with NULL values. Do you want to try with a random integer value for option '--union-char'? [Y/n] Y
+[22:51:12] [INFO] checking if the injection point on POST parameter 'usuario' is a false positive
+[22:51:27] [WARNING] false positive or unexploitable injection point detected
+[22:51:27] [WARNING] POST parameter 'usuario' does not seem to be injectable
+[22:51:27] [WARNING] POST parameter 'password' does not appear to be dynamic
+[22:51:37] [WARNING] heuristic (basic) test shows that POST parameter 'password' might not be injectable
+[22:51:47] [INFO] testing for SQL injection on POST parameter 'password'
+[22:51:47] [INFO] testing 'AND boolean-based blind - WHERE or HAVING clause'
+[22:53:28] [INFO] testing 'Boolean-based blind - Parameter replace (original value)'
+[22:53:48] [INFO] testing 'Generic inline queries'
+it is recommended to perform only basic UNION tests if there is not at least one other (potential) technique found. Do you want to reduce the number of requests? [Y/n] Y
+[22:53:58] [INFO] testing 'Generic UNION query (63) - 1 to 10 columns'
+[23:06:29] [WARNING] POST parameter 'password' does not seem to be injectable
+[23:06:29] [WARNING] POST parameter 'login' does not appear to be dynamic
+[23:06:39] [WARNING] heuristic (basic) test shows that POST parameter 'login' might not be injectable
+[23:06:49] [INFO] testing for SQL injection on POST parameter 'login'
+[23:06:50] [INFO] testing 'AND boolean-based blind - WHERE or HAVING clause'
+[23:07:40] [INFO] testing 'Boolean-based blind - Parameter replace (original value)'
+[23:07:50] [INFO] testing 'Generic inline queries'
+[23:08:00] [INFO] testing 'Generic UNION query (63) - 1 to 10 columns'
+[23:16:21] [WARNING] POST parameter 'login' does not seem to be injectable
+[23:16:21] [CRITICAL] all tested parameters do not appear to be injectable. Try to increase values for '--level'/'--risk' options if you wish to perform more tests. If you suspect that there is some kind of protection mechanism involved (e.g. WAF) maybe you could try to use option '--tamper' (e.g. '--tamper=space2comment') and/or switch '--random-agent'
+[23:16:21] [WARNING] HTTP error codes detected during run:
+500 (Internal Server Error) - 69 times
+
+[*] ending @ 23:16:21 /2026-05-16/
+
